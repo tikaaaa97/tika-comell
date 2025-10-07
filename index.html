@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cerpen dengan h1, p, tabel, dan form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    .cerita {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 40px;
+      border-radius: 8px;
+      background-color: #f9f9f9;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    table, th, td {
+      border: 1px solid #555;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    form label {
+      font-weight: bold;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 12px 0;
+      box-sizing: border-box;
+    }
+    form button {
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cerita" id="cerita1">
+    <h1>Senja di Atas Bukit</h1>
+
+    <p>Raka kembali ke bukit kecil di pinggir desa, tempat yang dulu sering ia kunjungi bersama Ayah. Angin sore membelai rambutnya saat ia duduk dan membuka buku catatan tua milik Ayah.</p>
+
+    <p>Di dalamnya, ia menemukan halaman yang membuatnya terdiam — sebuah tabel kecil, berisi daftar janji mereka berdua.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Janji</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Melihat matahari terbit bersama</td>
+          <td>Belum Terpenuhi</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Menanam pohon mangga</td>
+          <td>Sudah Terpenuhi</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Membaca puisi di bukit</td>
+          <td>Sudah Terpenuhi</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Raka tersenyum kecil. “Masih ada satu janji yang belum kita tepati, Yah,” bisiknya. Ia memandang matahari yang mulai tenggelam, lalu menutup buku itu dengan hati yang hangat.</p>
+  </div>
+
+  <div class="cerita" id="cerita2">
+    <h1>Surat untuk Masa Depan</h1>
+
+    <p>Dinda duduk di depan meja belajar, membuka laptopnya. Ia ingin menulis surat untuk dirinya sendiri lima tahun ke depan. Surat itu akan disimpan di sebuah website khusus yang bisa diakses nanti.</p>
+
+    <p>Dengan hati-hati, ia mengisi formulir yang muncul di layar:</p>
+
+    <form action="#" method="post">
+      <label for="nama">Nama:</label><br />
+      <input type="text" id="nama" name="nama" value="Dinda" /><br />
+
+      <label for="usia">Usia:</label><br />
+      <input type="number" id="usia" name="usia" value="17" /><br />
+
+      <label for="pesan">Pesan untuk masa depan:</label><br />
+      <textarea id="pesan" name="pesan" rows="4" cols="30">Jangan pernah menyerah, terus kejar impianmu.</textarea><br />
+
+      <button type="submit">Kirim</button>
+    </form>
+
+    <p>Setelah selesai, Dinda menekan tombol <strong>Kirim</strong>. Ia tersenyum, merasa lebih percaya diri untuk menghadapi masa depan.</p>
+  </div>
+
+</body>
+</html>
